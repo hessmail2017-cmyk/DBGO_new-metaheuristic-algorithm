@@ -1,0 +1,7 @@
+# Additional requirements for the deadline-aware LoRA study (needs an NVIDIA GPU with CUDA)
+# Install PyTorch first, following https://pytorch.org for your CUDA version, then:
+-r requirements.txt
+torch>=2.1
+transformers>=4.40
+peft>=0.10
+datasets>=2.19
